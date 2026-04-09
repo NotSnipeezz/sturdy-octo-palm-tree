@@ -17,7 +17,7 @@ env:
 
 jobs:
   export-and-run:
-    runs-on: ubuntu-22.04
+    runs-on: tenki-standard-large-8c-16g
     strategy:
       matrix:
         worker: [
